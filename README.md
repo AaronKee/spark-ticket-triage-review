@@ -1,5 +1,6 @@
 # HER Hack-Astron #10 - 客服工单分拣复核台
 
+
 一句话：一台 2017 年的 8GB 轻薄本，不联网、不调任何云端 API，用 SparkACEHarness 跑 Spark-X2.6-1.7B，把 24 条混着假紧急、VIP 冻结、重复扣款的中文客服工单，做成一张带「必须人工复核」清单的 Excel——不只给分类，还告诉值班组长哪 21 条必须人看、为什么。
 
 - 赛道：Local support desk（主）· Run locally on your own hardware（兼）
@@ -38,3 +39,8 @@
 - AI 辅助：WorkBuddy 智能体完成本机环境部署、提示词、5 批调用、解析比对与工作簿脚本、教程初稿；人工负责设定验收标准与最终确认。AI 辅助在教程正文逐项说明。
 
 所有工单与数据均为合成样例，不含任何真实客户信息；本仓库不含任何密钥、Cookie 或本机临时令牌。
+## 当前仓库文件说明
+
+- `review_data.csv` — 24 条工单逐行复核总表（模型判定、手工答案键、一致/分歧、复核结论与复核原因；UTF-8，可直接逐行核对）。
+- `README.md` — 本页。
+- 实机截图、工作簿渲染图与完整指标见 [issue #7 登记评论](https://github.com/XHToken/spark-ace-harness/issues/7#issuecomment-7945600321) 中的 imgbb 图链；图文教程与复现脚本将陆续补齐到本仓库。
